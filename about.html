@@ -6,38 +6,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Me | My Portfolio</title>
+    <title>About Me | Sahil Nishat</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="game.html">Games</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">SN</a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="game.html">Game</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle">
+            ☀ ☾
+        </button>
+
+    </header>
 
 
-    <!-- About Me Section -->
     <main class="about-page">
 
+        <!-- PERSONAL INTRODUCTION -->
         <section class="about-intro">
 
-            <p class="section-label">GET TO KNOW ME</p>
+            <p class="section-label">01 / GET TO KNOW ME</p>
 
-            <h1>About Me</h1>
+            <h1>About Me.</h1>
+
+            <h2>Game Development Student</h2>
 
             <p>
                 I'm a Video Game Development student at LaSalle College
                 in Montreal, Canada. I'm interested in technology,
                 game development, and digital creativity.
+            </p>
 
+            <p>
                 I enjoy exploring how games are designed and built,
                 especially level design, 3D environments, and game engines.
                 I'm constantly looking to improve my skills and learn
@@ -47,20 +63,25 @@
         </section>
 
 
-        <!-- Educational Background -->
+        <!-- EDUCATIONAL BACKGROUND -->
         <section class="education">
 
-            <p class="section-label">MY BACKGROUND</p>
+            <p class="section-label">02 / MY BACKGROUND</p>
 
             <h2>Educational Background</h2>
 
-            <div class="education-card">
+            <article class="education-card">
 
-                <h3>LaSalle College</h3>
+                <div class="education-header">
+                    <div>
+                        <h3>LaSalle College</h3>
+                        <p class="education-date">
+                            Video Game Development DEC
+                        </p>
+                    </div>
 
-                <p class="education-date">
-                    Video Game Development DEC
-                </p>
+                    <span class="education-tag">Education</span>
+                </div>
 
                 <p>
                     Currently studying Video Game Development,
@@ -69,11 +90,14 @@
                     game engines to interactive design.
                 </p>
 
-            </div>
+            </article>
 
         </section>
 
     </main>
+
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>

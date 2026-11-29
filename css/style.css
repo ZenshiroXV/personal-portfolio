@@ -527,3 +527,121 @@ button {
     }
 
 }
+
+
+/* ================================
+   ABOUT PAGE
+================================ */
+
+.about-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 75px 40px;
+}
+
+.about-intro {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.section-label {
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.about-intro h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.about-intro h2 {
+    font-size: 20px;
+    color: #aaa;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.about-intro p:not(.section-label) {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    max-width: 700px;
+}
+
+
+/* EDUCATION */
+
+.education h2 {
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.education-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid #303030;
+    border-radius: 16px;
+    padding: 25px;
+    max-width: 750px;
+    transition: 0.2s ease;
+}
+
+.education-card:hover {
+    border-color: #666;
+    transform: translateY(-3px);
+}
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.education-header h3 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.education-date {
+    color: #999;
+    font-size: 13px;
+}
+
+.education-tag {
+    background: #252525;
+    border: 1px solid #444;
+    border-radius: 20px;
+    padding: 7px 13px;
+    font-size: 12px;
+    color: #ccc;
+}
+
+.education-card > p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .about-page {
+        padding: 45px 6%;
+    }
+
+    .about-intro h1 {
+        font-size: 34px;
+    }
+
+    .education-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
