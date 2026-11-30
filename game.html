@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Game | Sahil Nishat</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">SN</a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="game.html" class="active">Game</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle">
+            ☀ ☾
+        </button>
+
+    </header>
+
+
+    <!-- GAME PAGE -->
+    <main class="game-page">
+
+        <section class="game-intro">
+
+            <p class="section-label">05 / INTERACTIVE GAME</p>
+
+            <h1>Reaction Time<span>.</span></h1>
+
+            <p>
+                Test your reflexes. Wait for the signal,
+                then click as fast as you can.
+            </p>
+
+        </section>
+
+
+        <!-- GAME AREA -->
+        <section class="reaction-game">
+
+            <div class="game-stats">
+
+                <div class="stat">
+                    <p>YOUR TIME</p>
+                    <h2 id="reaction-time">-- ms</h2>
+                </div>
+
+                <div class="stat">
+                    <p>BEST TIME</p>
+                    <h2 id="best-time">-- ms</h2>
+                </div>
+
+            </div>
+
+
+            <div id="game-box" class="game-box">
+
+                <h2 id="game-message">Ready to test your reflexes?</h2>
+
+                <p id="game-instructions">
+                    Press the button below to begin.
+                </p>
+
+            </div>
+
+
+            <button id="start-button" class="game-button">
+                Start Game
+            </button>
+
+
+            <p class="game-rules">
+                Wait until the box turns green. Clicking too early
+                will count as a false start.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/game.js"></script>
+
+</body>
+</html>

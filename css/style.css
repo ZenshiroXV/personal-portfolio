@@ -645,3 +645,438 @@ button {
     }
 
 }
+
+
+
+/* SKILLS PAGE - COMPACT LAYOUT */
+
+.skills-page {
+    width: calc(100% - 60px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 0 60px;
+}
+
+/* INTRO */
+
+.skills-intro {
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.skills-intro h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.skills-intro > p:last-child {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #999;
+}
+
+/* GRID */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 30px;
+}
+
+/* CATEGORY CARDS */
+
+.skill-category {
+    padding: 22px 24px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-category:hover {
+    transform: translateY(-3px);
+    border-color: #777;
+}
+
+.skill-number {
+    font-size: 11px;
+    margin-bottom: 14px;
+}
+
+.skill-category h2 {
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.skill-description {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* SKILL BADGES */
+
+.skill-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.skill {
+    padding: 9px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+/* FOOTER NOTE */
+
+.skills-note {
+    margin-top: 35px;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .skills-page {
+        width: calc(100% - 36px);
+        padding-top: 40px;
+    }
+
+    .skills-intro h1 {
+        font-size: 34px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+}
+
+
+/* PROJECTS PAGE */
+
+.projects-page {
+    width: calc(100% - 60px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 0 60px;
+}
+
+.projects-intro {
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.projects-intro h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.projects-intro > p:last-child {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* SEARCH AND FILTERS */
+
+.project-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+#project-search {
+    width: 260px;
+    padding: 11px 15px;
+    background: #151515;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+    outline: none;
+}
+
+#project-search:focus {
+    border-color: #888;
+}
+
+.project-filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filter-button {
+    padding: 10px 15px;
+    background: #151515;
+    color: #aaa;
+    border: 1px solid #333;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: white;
+    color: black;
+    border-color: white;
+}
+
+/* PROJECT GRID */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.portfolio-project {
+    overflow: hidden;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.portfolio-project:hover {
+    transform: translateY(-4px);
+    border-color: #777;
+}
+
+/* IMAGE PLACEHOLDER */
+
+.project-placeholder-image {
+    height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #171717;
+    border-bottom: 1px solid #333;
+    color: #666;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+/* PROJECT INFORMATION */
+
+.project-card-content {
+    padding: 20px;
+}
+
+.project-type {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.project-card-content h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.project-description {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.project-technologies {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.project-technologies span {
+    padding: 7px 10px;
+    border-radius: 20px;
+    background: #202020;
+    color: #ccc;
+    font-size: 11px;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1px solid #333;
+}
+
+.project-links span {
+    color: #888;
+    font-size: 11px;
+}
+
+.no-projects {
+    display: none;
+    color: #999;
+    text-align: center;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .projects-page {
+        width: calc(100% - 36px);
+        padding-top: 40px;
+    }
+
+    .projects-intro h1 {
+        font-size: 34px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #project-search {
+        width: 100%;
+    }
+
+}
+
+/* GAME PAGE */
+
+.game-page {
+    width: calc(100% - 60px);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 55px 0 70px;
+}
+
+.game-intro {
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.game-intro h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.game-intro > p:last-child {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* GAME CONTAINER */
+
+.reaction-game {
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.game-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 22px;
+}
+
+.stat p {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.stat h2 {
+    font-size: 22px;
+}
+
+/* GAME BOX */
+
+.game-box {
+    min-height: 260px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #171717;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    transition: background 0.2s ease;
+    cursor: default;
+}
+
+.game-box h2 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.game-box p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.game-box.waiting {
+    background: #a83232;
+}
+
+.game-box.go {
+    background: #25834a;
+    cursor: pointer;
+}
+
+/* GAME BUTTON */
+
+.game-button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-button:hover {
+    opacity: 0.8;
+}
+
+.game-rules {
+    color: #888;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .game-page {
+        width: calc(100% - 36px);
+        padding-top: 40px;
+    }
+
+    .game-intro h1 {
+        font-size: 34px;
+    }
+
+    .reaction-game {
+        padding: 16px;
+    }
+
+    .game-box {
+        min-height: 220px;
+    }
+
+}
