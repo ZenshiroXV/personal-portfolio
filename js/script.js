@@ -1,6 +1,7 @@
 
-// PROJECT SEARCH AND FILTER
+/* PROJECT SEARCH AND FILTER */
 
+// Get project elements
 const searchInput = document.getElementById("project-search");
 const filterButtons = document.querySelectorAll(".filter-button");
 const projectCards = document.querySelectorAll(".portfolio-project");
@@ -8,157 +9,183 @@ const noProjects = document.getElementById("no-projects");
 
 let currentFilter = "all";
 
-// Filter projects by category
-filterButtons.forEach(button => {
+// Only run project search on the Projects page
+if (searchInput) {
 
-    button.addEventListener("click", function() {
+    // Filter buttons
+    filterButtons.forEach(button => {
 
-        currentFilter = this.dataset.filter;
+        button.addEventListener("click", function() {
 
-        filterButtons.forEach(btn => {
-            btn.classList.remove("active");
+            currentFilter = this.dataset.filter;
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+            filterProjects();
+
         });
 
-        this.classList.add("active");
+    });
+
+
+    // Search projects
+    searchInput.addEventListener("input", function() {
 
         filterProjects();
 
     });
 
-});
+
+    // Filter projects by name and category
+    function filterProjects() {
+
+        const searchText = searchInput.value.toLowerCase();
+
+        let visibleProjects = 0;
+
+        projectCards.forEach(card => {
+
+            const heading = card.querySelector("h2");
+            const projectName = heading ? heading.textContent.toLowerCase() : "";
+            const category = card.dataset.category;
+
+            const matchesSearch = projectName.includes(searchText);
+
+            const matchesFilter =
+                currentFilter === "all" || category === currentFilter;
+
+            if (matchesSearch && matchesFilter) {
+
+                card.style.display = "block";
+                visibleProjects++;
+
+            } else {
+
+                card.style.display = "none";
+
+            }
+
+        });
+
+        if (noProjects) {
+            noProjects.style.display =
+                visibleProjects === 0 ? "block" : "none";
+        }
+
+    }
+
+}
 
 
-// Search projects by name
-searchInput.addEventListener("input", function() {
+/* CONTACT FORM VALIDATION */
 
-    filterProjects();
+// Get form elements
+const contactForm = document.getElementById("contact-form");
 
-});
+if (contactForm) {
+
+    const nameInput = document.getElementById("contact-name");
+    const emailInput = document.getElementById("contact-email");
+    const subjectInput = document.getElementById("contact-subject");
+    const messageInput = document.getElementById("contact-message");
+
+    const nameError = document.getElementById("name-error");
+    const emailError = document.getElementById("email-error");
+    const subjectError = document.getElementById("subject-error");
+    const messageError = document.getElementById("message-error");
+
+    const successMessage = document.getElementById("form-success");
 
 
-// Display matching projects
-function filterProjects() {
+    // Check the form when the user submits it
+    contactForm.addEventListener("submit", function(event) {
 
-    const searchText = searchInput.value.toLowerCase();
+        event.preventDefault();
 
-    let visibleProjects = 0;
+        // Get values and remove extra spaces
+        const name = nameInput.value.trim();
+        const email = emailInput.value.trim();
+        const subject = subjectInput.value.trim();
+        const message = messageInput.value.trim();
 
-    projectCards.forEach(card => {
+        // Reset previous errors
+        nameError.textContent = "";
+        emailError.textContent = "";
+        subjectError.textContent = "";
+        messageError.textContent = "";
+        successMessage.textContent = "";
 
-        const projectName = card.querySelector("h2").textContent.toLowerCase();
-        const category = card.dataset.category;
+        nameInput.classList.remove("input-error");
+        emailInput.classList.remove("input-error");
+        subjectInput.classList.remove("input-error");
+        messageInput.classList.remove("input-error");
 
-        const matchesSearch = projectName.includes(searchText);
-        const matchesFilter = currentFilter === "all" || category === currentFilter;
+        let isValid = true;
 
-        if (matchesSearch && matchesFilter) {
 
-            card.style.display = "block";
-            visibleProjects++;
+        // Validate name
+        if (name === "") {
 
-        } else {
+            nameError.textContent = "Please enter your full name.";
+            nameInput.classList.add("input-error");
+            isValid = false;
 
-            card.style.display = "none";
+        }
+
+
+        // Validate email
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (email === "") {
+
+            emailError.textContent = "Please enter your email address.";
+            emailInput.classList.add("input-error");
+            isValid = false;
+
+        } else if (!emailPattern.test(email)) {
+
+            emailError.textContent = "Please enter a valid email address.";
+            emailInput.classList.add("input-error");
+            isValid = false;
+
+        }
+
+
+        // Validate subject
+        if (subject === "") {
+
+            subjectError.textContent = "Please enter a subject.";
+            subjectInput.classList.add("input-error");
+            isValid = false;
+
+        }
+
+
+        // Validate message
+        if (message === "") {
+
+            messageError.textContent = "Please enter a message.";
+            messageInput.classList.add("input-error");
+            isValid = false;
+
+        }
+
+
+        // Display result
+        if (isValid) {
+
+            successMessage.textContent =
+                "Your form has been successfully validated! Thank you for your message.";
+
+            contactForm.reset();
 
         }
 
     });
 
-    noProjects.style.display = visibleProjects === 0 ? "block" : "none";
-
 }
 
-// REACTION TIME GAME
-
-const gameBox = document.getElementById("game-box");
-const startButton = document.getElementById("start-button");
-
-const gameMessage = document.getElementById("game-message");
-const gameInstructions = document.getElementById("game-instructions");
-
-const reactionTime = document.getElementById("reaction-time");
-const bestTime = document.getElementById("best-time");
-
-let startTime;
-let timer;
-let gameStarted = false;
-let bestScore = null;
-
-
-// START GAME
-startButton.addEventListener("click", function() {
-
-    clearTimeout(timer);
-
-    gameStarted = false;
-
-    gameBox.className = "game-box";
-
-    gameMessage.textContent = "Wait for green...";
-    gameInstructions.textContent = "Get ready!";
-
-    reactionTime.textContent = "-- ms";
-
-    startButton.disabled = true;
-
-    gameBox.classList.add("waiting");
-
-    const randomDelay = Math.random() * 3000 + 2000;
-
-    timer = setTimeout(function() {
-
-        gameBox.classList.remove("waiting");
-        gameBox.classList.add("go");
-
-        gameMessage.textContent = "CLICK NOW!";
-        gameInstructions.textContent = "Click the green area!";
-
-        startTime = Date.now();
-        gameStarted = true;
-
-    }, randomDelay);
-
-});
-
-
-// CLICK GAME AREA
-gameBox.addEventListener("click", function() {
-
-    if (gameStarted) {
-
-        const endTime = Date.now();
-
-        const score = endTime - startTime;
-
-        gameStarted = false;
-
-        gameBox.className = "game-box";
-
-        gameMessage.textContent = "Your reaction time: " + score + " ms";
-        gameInstructions.textContent = "Press Start to try again.";
-
-        reactionTime.textContent = score + " ms";
-
-        if (bestScore === null || score < bestScore) {
-
-            bestScore = score;
-            bestTime.textContent = bestScore + " ms";
-
-        }
-
-        startButton.disabled = false;
-
-    } else if (gameBox.classList.contains("waiting")) {
-
-        clearTimeout(timer);
-
-        gameBox.className = "game-box";
-
-        gameMessage.textContent = "Too early!";
-        gameInstructions.textContent = "Wait until the box turns green.";
-
-        startButton.disabled = false;
-
-    }
-
-});

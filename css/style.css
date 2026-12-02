@@ -1080,3 +1080,376 @@ button {
     }
 
 }
+
+
+/* ================================
+   SNAKE GAME
+================================ */
+
+.snake-game {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+/* SCORE */
+
+.snake-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.snake-stat p {
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.snake-stat h2 {
+    font-size: 25px;
+}
+
+/* GAME STATUS */
+
+#snake-status {
+    color: #aaa;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* GAME BOARD */
+
+.snake-board-wrap {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 2px solid #444;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#game-canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #111;
+    image-rendering: pixelated;
+}
+
+/* BUTTONS */
+
+.snake-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.snake-buttons .game-button,
+.snake-buttons .restart-button {
+    margin: 0;
+}
+
+/* MOBILE DIRECTION BUTTONS */
+
+.direction-controls {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-top: 20px;
+}
+
+.direction-controls div {
+    display: flex;
+    gap: 6px;
+}
+
+.direction-controls button {
+    width: 43px;
+    height: 38px;
+    background: #252525;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* INSTRUCTIONS */
+
+.snake-instructions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-top: 1px solid #333;
+    padding-top: 18px;
+    margin-top: 25px;
+}
+
+.snake-instructions p {
+    color: #999;
+    font-size: 12px;
+}
+
+.snake-instructions strong {
+    color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .snake-game {
+        padding: 15px;
+    }
+
+    .direction-controls {
+        display: flex;
+    }
+
+    .snake-instructions {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+/* ================================
+   CONTACT PAGE
+================================ */
+
+.contact-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 30px 80px;
+}
+
+.contact-intro {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.contact-intro h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.contact-intro h1 span {
+    color: #baffb2;
+}
+
+.contact-intro > p:last-child {
+    color: #999;
+    line-height: 1.7;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 60px;
+}
+
+.contact-info h2,
+.contact-form-container h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p,
+.form-description {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contact-detail {
+    margin-bottom: 25px;
+}
+
+.contact-detail span {
+    display: block;
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.contact-detail p,
+.contact-detail a {
+    color: #eee;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.contact-detail a:hover {
+    color: #baffb2;
+}
+
+/* FORM */
+
+.contact-form-container {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    color: #ddd;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    background: #151515;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #baffb2;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.error-message {
+    display: block;
+    color: #ff7777;
+    font-size: 12px;
+    margin-top: 7px;
+    min-height: 15px;
+}
+
+.form-group .input-error {
+    border-color: #ff7777;
+}
+
+.contact-submit {
+    padding: 13px 22px;
+    background: #baffb2;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.contact-submit:hover {
+    background: #a2e99a;
+    transform: translateY(-2px);
+}
+
+.form-success {
+    color: #baffb2;
+    font-size: 13px;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-intro h1 {
+        font-size: 36px;
+    }
+
+    .contact-form-container {
+        padding: 20px;
+    }
+
+}
+
+/* PROFESSIONAL EXPERIENCE */
+
+.experience {
+    margin-top: 85px;
+    margin-bottom: 85px;
+}
+
+.experience h2 {
+    font-size: 26px;
+    margin: 15px 0 25px;
+}
+
+.experience-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid #353535;
+    border-radius: 12px;
+}
+
+/* EXPERIENCE CARD CONTENT */
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.experience-header h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.experience-role {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.experience-tag {
+    padding: 7px 12px;
+    background: rgba(186, 255, 178, 0.1);
+    color: #baffb2;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.experience-card > p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .experience-card {
+        padding: 18px;
+    }
+}
+
+
+

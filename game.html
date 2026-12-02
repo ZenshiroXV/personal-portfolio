@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Game | Sahil Nishat</title>
+    <title>Snake Game | Sahil Nishat</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -43,54 +43,88 @@
 
             <p class="section-label">05 / INTERACTIVE GAME</p>
 
-            <h1>Reaction Time<span>.</span></h1>
+            <h1>Snake Game<span>.</span></h1>
 
             <p>
-                Test your reflexes. Wait for the signal,
-                then click as fast as you can.
+                Eat apples, grow longer, and try not to crash!
+                How high can you score?
             </p>
 
         </section>
 
 
-        <!-- GAME AREA -->
-        <section class="reaction-game">
+        <!-- GAME CONTAINER -->
+        <section class="snake-game">
 
-            <div class="game-stats">
+            <!-- SCORE -->
+            <div class="snake-stats">
 
-                <div class="stat">
-                    <p>YOUR TIME</p>
-                    <h2 id="reaction-time">-- ms</h2>
+                <div class="snake-stat">
+                    <p>SCORE</p>
+                    <h2 id="score">0</h2>
                 </div>
 
-                <div class="stat">
-                    <p>BEST TIME</p>
-                    <h2 id="best-time">-- ms</h2>
+                <div class="snake-stat">
+                    <p>BEST SCORE</p>
+                    <h2 id="best-score">0</h2>
                 </div>
 
             </div>
 
 
-            <div id="game-box" class="game-box">
-
-                <h2 id="game-message">Ready to test your reflexes?</h2>
-
-                <p id="game-instructions">
-                    Press the button below to begin.
-                </p>
-
-            </div>
-
-
-            <button id="start-button" class="game-button">
-                Start Game
-            </button>
-
-
-            <p class="game-rules">
-                Wait until the box turns green. Clicking too early
-                will count as a false start.
+            <!-- GAME MESSAGE -->
+            <p id="snake-status">
+                Press Start Game to begin!
             </p>
+
+
+            <!-- GAME BOARD -->
+            <div class="snake-board-wrap">
+
+                <canvas id="game-canvas"
+                    width="400"
+                    height="400">
+                </canvas>
+
+            </div>
+
+
+            <!-- BUTTONS -->
+            <div class="snake-buttons">
+
+                <button id="start-button" class="game-button">
+                    Start Game
+                </button>
+
+                <button id="restart-button" class="restart-button">
+                    Restart
+                </button>
+
+            </div>
+
+
+            <!-- MOBILE CONTROLS -->
+            <div class="direction-controls">
+
+                <button data-direction="up">▲</button>
+
+                <div>
+                    <button data-direction="left">◀</button>
+                    <button data-direction="down">▼</button>
+                    <button data-direction="right">▶</button>
+                </div>
+
+            </div>
+
+
+            <!-- INSTRUCTIONS -->
+            <div class="snake-instructions">
+
+                <p><strong>Controls:</strong> WASD or Arrow Keys</p>
+                <p><span>🍎</span> Eat apples to grow</p>
+                <p><span>⚠</span> Avoid walls and yourself</p>
+
+            </div>
 
         </section>
 
