@@ -325,33 +325,6 @@ document.addEventListener("keydown", function (event) {
 });
 
 
-// MOBILE CONTROLS
-
-document.querySelectorAll("[data-direction]").forEach(function (button) {
-
-    button.addEventListener("click", function () {
-
-        const direction = button.dataset.direction;
-
-        if (direction === "up") {
-            changeDirection(0, -1);
-        }
-
-        if (direction === "down") {
-            changeDirection(0, 1);
-        }
-
-        if (direction === "left") {
-            changeDirection(-1, 0);
-        }
-
-        if (direction === "right") {
-            changeDirection(1, 0);
-        }
-    });
-});
-
-
 // END GAME
 
 function endGame() {
