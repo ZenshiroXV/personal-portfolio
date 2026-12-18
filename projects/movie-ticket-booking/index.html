@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Ticket Booking Form</title>
+  <style>
+   
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+    }
+
+   
+    .section {
+      border: 1px solid gray;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+   
+    .section h2 {
+      font-size: 16px;
+      margin: 0 0 10px 0;
+    }
+
+    
+    .row {
+      margin-bottom: 8px;
+    }
+
+    
+    label {
+      font-weight: bold;
+    }
+
+    
+    input, select, textarea {
+      padding: 4px;
+      margin-left: 5px;
+    }
+
+    
+    .small {
+      width: 200px;
+    }
+
+  
+    textarea {
+      width: 350px;
+      height: 60px;
+      vertical-align: top;
+    }
+
+    
+    button {
+      padding: 6px 12px;
+      margin-right: 6px;
+      cursor: pointer;
+    }
+
+    
+    .checkbox-line {
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Movie Ticket Booking Form</h1>
+
+  <form>
+
+    
+    <div class="section">
+      <h2>Customer Information</h2>
+
+      <div class="row">
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" class="small">
+      </div>
+
+      <div class="row">
+        <label>Password:</label>
+        <input type="password" class="small">
+      </div>
+
+      <div class="row">
+        <label>Email:</label>
+        <input type="email" placeholder="example@email.com" class="small">
+      </div>
+
+      <div class="row">
+        <label>Phone:</label>
+        <input type="tel" placeholder="514-555-1234" class="small">
+      </div>
+
+      <div class="row">
+        <label>Website:</label>
+        <input type="url" placeholder="https://example.com" class="small">
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>Movie Information</h2>
+
+      <div class="row">
+        <label>Choose a Movie:</label>
+        <select class="small">
+          <option>Action</option>
+          <option>Mission Impossible</option>
+          <option>Fast &amp; Furious</option>
+          <option>Comedy</option>
+          <option>The Mask</option>
+          <option>Mr. Bean</option>
+          <option>Science Fiction</option>
+          <option>Interstellar</option>
+          <option>Avatar</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label>Search for a Movie:</label>
+        <input type="text" placeholder="Search movies..." class="small">
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>Show Information</h2>
+
+      <div class="row">
+        <label>Show Date:</label>
+        <input type="date" class="small">
+      </div>
+
+      <div class="row">
+        <label>Show Time:</label>
+        <input type="time" class="small">
+      </div>
+
+      <div class="row">
+        <label>Special Event:</label>
+        <input type="datetime-local" class="small">
+      </div>
+
+      <div class="row">
+        <label>Preferred Month:</label>
+        <input type="month" class="small">
+      </div>
+
+      <div class="row">
+        <label>Preferred Week:</label>
+        <input type="week" class="small">
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>Ticket Information</h2>
+
+      <div class="row">
+        <label>Number of Tickets:</label>
+        <input type="number" value="1" min="1" class="small">
+      </div>
+
+      <div class="row">
+        <label>Ticket Type:</label><br>
+        <div class="checkbox-line">
+          <input type="radio" name="ticket" checked> Adult<br>
+          <input type="radio" name="ticket"> Child<br>
+          <input type="radio" name="ticket"> Senior
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="section">
+      <h2>Movie Extras</h2>
+      <p>Select your extras:</p>
+      <div class="checkbox-line">
+        <input type="checkbox"> Popcorn<br>
+        <input type="checkbox"> Soft Drink<br>
+        <input type="checkbox"> Nachos
+      </div>
+    </div>
+
+   
+    <div class="section">
+      <h2>Movie Preferences</h2>
+
+      <div class="row">
+        <label>Trailer Volume:</label>
+        <input type="range" min="0" max="100" value="60">
+      </div>
+
+      <div class="row">
+        <label>Favorite Theme Color:</label>
+        <input type="color" value="#000000">
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>File Upload</h2>
+
+      <div class="row">
+        <label>Upload a Movie Poster:</label>
+        <input type="file" accept="image/*">
+      </div>
+
+      <div class="row">
+        <label>Upload Multiple Files:</label>
+        <input type="file" multiple>
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>Comments and Requests</h2>
+
+      <div class="row">
+        <label>Special Requests:</label><br>
+        <textarea placeholder="Enter your special requests..."></textarea>
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <h2>Booking Security</h2>
+
+      <div class="row">
+        <label>4-Digit Booking Code:</label>
+        <input type="text" value="1234" maxlength="4" class="small">
+      </div>
+    </div>
+
+    
+    <div class="section">
+      <div class="row">
+        <label>Selected Cinema:</label>
+        <input type="text" value="Downtown Cinema" readonly class="small">
+      </div>
+
+      <div class="row">
+        <label>Discount Code:</label>
+        <input type="text" value="Currently Unavailable" readonly class="small">
+      </div>
+
+      <div class="row">
+        <button type="submit">Book Tickets</button>
+        <button type="reset">Clear Form</button>
+        <button type="button">Check Availability</button>
+        <button type="button">Print Information</button>
+      </div>
+    </div>
+
+  </form>
+
+</body>
+</html>

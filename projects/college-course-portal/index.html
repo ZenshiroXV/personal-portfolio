@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Course Portal</title>
+    <style>
+        /* Basic styling to make boxes and layout look like the image */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .box {
+            border: 2px solid black;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 10px; /* Space between buttons */
+        }
+        .nav-buttons button {
+            padding: 8px 15px;
+            border: 2px solid black;
+            background-color: white;
+            color: blue;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        /* Layout for the three course cards */
+        .course-container {
+            display: flex;
+            gap: 15px;
+        }
+        .course-card {
+            border: 2px solid black;
+            padding: 15px;
+            flex: 1; /* Makes all three cards equal width */
+        }
+        /* Inner box for the course details */
+        .course-details {
+            border: 2px solid black;
+            padding: 10px;
+            margin: 15px 0;
+        }
+        .course-details p {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+        .view-btn {
+            padding: 8px 15px;
+            border: 2px solid black;
+            background-color: #f0f0f0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        /* Footer styling */
+        .footer {
+            border: 2px solid black;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="box">
+        <h1>College Course Portal</h1>
+        <p>Explore our courses and start building your skills for the future.</p>
+    </div>
+
+    <!-- Navigation Section -->
+    <div class="box nav-buttons">
+        <button>Home</button>
+        <button>Courses</button>
+        <button>Programs</button>
+        <button>Students</button>
+        <button>Contact</button>
+    </div>
+
+    <!-- Welcome Section -->
+    <div class="box">
+        <h2>Welcome to Our College</h2>
+        <p>Our college offers practical courses designed to help students develop technical and professional skills.</p>
+        <p>Choose a course below to learn more.</p>
+    </div>
+
+    <!-- Available Courses Section -->
+    <div class="box">
+        <h2>Available Courses</h2>
+        <p>We currently offer the following courses:</p>
+
+        <!-- This div holds the three course cards side-by-side -->
+        <div class="course-container">
+            
+            <!-- Course 1: HTML & CSS -->
+            <div class="course-card">
+                <h3>HTML & CSS</h3>
+                <p>Learn how to create and design modern web pages.</p>
+                <div class="course-details">
+                    <p>Duration: 8 Weeks</p>
+                    <p>Level: Beginner</p>
+                    <p>Classes: 2 Days / Week</p>
+                </div>
+                <button class="view-btn">View Course</button>
+            </div>
+
+            <!-- Course 2: Java Programming -->
+            <div class="course-card">
+                <h3>Java Programming</h3>
+                <p>Learn programming fundamentals and object-oriented programming.</p>
+                <div class="course-details">
+                    <p>Duration: 10 Weeks</p>
+                    <p>Level: Intermediate</p>
+                    <p>Classes: 2 Days / Week</p>
+                </div>
+                <button class="view-btn">View Course</button>
+            </div>
+
+            <!-- Course 3: Web Development -->
+            <div class="course-card">
+                <h3>Web Development</h3>
+                <p>Learn how to build complete web applications.</p>
+                <div class="course-details">
+                    <p>Duration: 12 Weeks</p>
+                    <p>Level: Advanced</p>
+                    <p>Classes: 3 Days / Week</p>
+                </div>
+                <button class="view-btn">View Course</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="footer">
+        <p>&copy; 2026 College Course Portal</p>
+        <p>Email: info@college.com</p>
+        <p>Phone: 555-123-4567</p>
+    </div>
+
+</body>
+</html>
