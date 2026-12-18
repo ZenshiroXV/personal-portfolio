@@ -3,12 +3,14 @@
    1. GENERAL SETTINGS
 ================================ */
 
+/* Applies to every element: removes browser-default spacing and makes width/height calculations easier. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Sets the overall page font, dark background, text colour, minimum screen height, and subtle grid pattern. */
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #090909;
@@ -20,11 +22,13 @@ body {
     background-size: 140px 140px;
 }
 
+/* Gives links their default colour and removes the underline. */
 a {
     color: inherit;
     text-decoration: none;
 }
 
+/* Makes buttons use the same font as the rest of the website. */
 button {
     font-family: inherit;
 }
@@ -34,6 +38,7 @@ button {
    2. NAVIGATION BAR
 ================================ */
 
+/* Styles the top navigation bar and lays its contents out in one horizontal row. */
 .navbar {
     height: 72px;
     width: 100%;
@@ -45,18 +50,21 @@ button {
     position: relative;
 }
 
+/* Controls the size, weight, and spacing of the portfolio logo. */
 .logo {
     font-size: 30px;
     font-weight: bold;
     letter-spacing: -2px;
 }
 
+/* Arranges the navigation links in a row and removes the list bullets. */
 .nav-links {
     display: flex;
     list-style: none;
     gap: 42px;
 }
 
+/* Styles the individual navigation links. */
 .nav-links a {
     color: #aaa;
     font-size: 15px;
@@ -65,14 +73,17 @@ button {
 }
 
 .nav-links a:hover,
+/* Adds an underline to the link for the current page. */
 .nav-links a.active {
     color: white;
 }
 
+/* Adds an underline to the link for the current page. */
 .nav-links a.active {
     border-bottom: 2px solid white;
 }
 
+/* Styles the button used to switch the website theme. */
 .theme-toggle {
     background: #202020;
     color: white;
@@ -88,6 +99,7 @@ button {
    3. HERO SECTION
 ================================ */
 
+/* Creates the main introduction area and divides it into two columns on larger screens. */
 .hero {
     min-height: 430px;
     padding: 65px 5.5% 45px;
@@ -96,11 +108,13 @@ button {
     align-items: center;
 }
 
+/* Controls the width and stacking position of the text in the hero area. */
 .hero-content {
     max-width: 570px;
     z-index: 1;
 }
 
+/* Styles the small welcome label above the main heading. */
 .welcome-badge {
     display: inline-block;
     background: #1d1d1d;
@@ -111,18 +125,21 @@ button {
     margin-bottom: 20px;
 }
 
+/* Styles the main heading in the hero section. */
 .hero h1 {
     font-size: clamp(30px, 3.1vw, 48px);
     letter-spacing: -1.5px;
     margin-bottom: 5px;
 }
 
+/* Styles the subtitle below the main hero heading. */
 .hero h2 {
     font-size: 23px;
     color: #aaa;
     margin-bottom: 18px;
 }
 
+/* Controls the appearance and readability of the hero paragraph. */
 .hero-description {
     color: #aaa;
     font-size: 16px;
@@ -130,12 +147,14 @@ button {
     max-width: 500px;
 }
 
+/* Places the hero action buttons beside each other with spacing. */
 .hero-buttons {
     display: flex;
     gap: 14px;
     margin-top: 25px;
 }
 
+/* Provides the shared shape, spacing, and transition for hero buttons. */
 .button {
     padding: 13px 20px;
     border-radius: 30px;
@@ -143,21 +162,25 @@ button {
     transition: 0.2s ease;
 }
 
+/* Styles the main, filled hero button. */
 .button-primary {
     background: white;
     color: black;
 }
 
+/* Changes the main button slightly when the pointer is over it. */
 .button-primary:hover {
     background: #ccc;
     transform: translateY(-2px);
 }
 
+/* Styles the secondary, outlined hero button. */
 .button-outline {
     border: 1px solid #777;
     color: white;
 }
 
+/* Adds a background and slight movement when the outlined button is hovered. */
 .button-outline:hover {
     background: #222;
     transform: translateY(-2px);
@@ -166,6 +189,7 @@ button {
 
 /* Empty space reserved for the cat image */
 
+/* Reserves and centres the visual/image area beside the hero text. */
 .hero-visual {
     height: 350px;
     display: flex;
@@ -173,6 +197,7 @@ button {
     justify-content: center;
 }
 
+/* Makes the placeholder fill the available visual area. */
 .visual-placeholder {
     width: 100%;
     height: 100%;
@@ -183,6 +208,7 @@ button {
    4. ABOUT BANNER
 ================================ */
 
+/* Styles the wide About callout banner on the home page. */
 .about-banner {
     margin: 0 3.5%;
     padding: 18px 25px;
@@ -197,6 +223,7 @@ button {
     border-radius: 19px;
 }
 
+/* Creates the circular icon background inside the About banner. */
 .about-icon {
     width: 36px;
     height: 36px;
@@ -212,20 +239,24 @@ button {
     font-weight: bold;
 }
 
+/* Lets the About banner text take up the remaining horizontal space. */
 .about-text {
     flex: 1;
 }
 
+/* Styles the About banner heading. */
 .about-text h3 {
     font-size: 15px;
     margin-bottom: 5px;
 }
 
+/* Styles the smaller description inside the About banner. */
 .about-text p {
     font-size: 13px;
     color: #bbb;
 }
 
+/* Styles the Learn More link like a button. */
 .learn-more {
     background: #090909;
     padding: 12px 20px;
@@ -234,6 +265,7 @@ button {
     transition: 0.2s ease;
 }
 
+/* Changes the Learn More button background on hover. */
 .learn-more:hover {
     background: #333;
 }
@@ -243,6 +275,7 @@ button {
    5. SKILLS AND PROJECTS
 ================================ */
 
+/* Lays out the skills and featured-project sections in columns. */
 .dashboard {
     display: grid;
     grid-template-columns: 0.85fr 1.35fr;
@@ -250,6 +283,7 @@ button {
     padding: 42px 3.5%;
 }
 
+/* Aligns a section icon and heading and adds space below them. */
 .section-title {
     display: flex;
     align-items: center;
@@ -257,10 +291,12 @@ button {
     margin-bottom: 18px;
 }
 
+/* Styles headings inside section-title areas. */
 .section-title h2 {
     font-size: 19px;
 }
 
+/* Controls the size and weight of section icons. */
 .section-icon {
     font-size: 24px;
     font-weight: bold;
@@ -269,12 +305,14 @@ button {
 
 /* SKILLS */
 
+/* Arranges the small skill items in a three-column grid. */
 .skills-list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 9px;
 }
 
+/* Styles an individual skill badge/card. */
 .skill {
     background: #1b1b1b;
     border: 1px solid #252525;
@@ -286,6 +324,7 @@ button {
     transition: 0.2s ease;
 }
 
+/* Adds a hover highlight and slight lift to a skill badge. */
 .skill:hover {
     background: #292929;
     border-color: #555;
@@ -295,31 +334,37 @@ button {
 
 /* PROJECTS */
 
+/* Positions the project section heading and its link at opposite ends. */
 .project-heading {
     justify-content: space-between;
 }
 
+/* Styles the link beside the project heading. */
 .project-heading a {
     color: #ccc;
     font-size: 13px;
 }
 
+/* Brightens that project heading link on hover. */
 .project-heading a:hover {
     color: white;
 }
 
+/* Groups and aligns the icon and title on the left. */
 .section-title-left {
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
+/* Arranges the home-page project cards in a two-column grid. */
 .project-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
 }
 
+/* Creates the base container and border for a featured project card. */
 .project-card {
     position: relative;
     overflow: hidden;
@@ -329,11 +374,13 @@ button {
     transition: 0.2s ease;
 }
 
+/* Highlights and slightly lifts a featured project card on hover. */
 .project-card:hover {
     border-color: #888;
     transform: translateY(-3px);
 }
 
+/* Creates the image/thumbnail area at the top of a featured project card. */
 .project-image {
     height: 105px;
     display: flex;
@@ -343,35 +390,42 @@ button {
     border-bottom: 1px solid #333;
 }
 
+/* Styles text displayed inside a project image placeholder. */
 .project-image span {
     font-size: 12px;
     letter-spacing: 2px;
     color: #aaa;
 }
 
+/* Gives Unity project placeholders their gradient background. */
 .unity-image {
     background: linear-gradient(135deg, #303030, #101010);
 }
 
+/* Gives Unreal project placeholders their gradient background. */
 .unreal-image {
     background: linear-gradient(135deg, #414141, #171717);
 }
 
+/* Adds spacing around the text inside a featured project card. */
 .project-info {
     padding: 12px 15px 16px;
     padding-right: 40px;
 }
 
+/* Styles a featured project's title. */
 .project-info h3 {
     font-size: 15px;
     margin-bottom: 5px;
 }
 
+/* Styles the short description inside a featured project card. */
 .project-info p {
     color: #aaa;
     font-size: 13px;
 }
 
+/* Positions and styles the circular arrow on a project card. */
 .project-arrow {
     position: absolute;
     right: 13px;
@@ -395,6 +449,7 @@ button {
    6. FOOTER
 ================================ */
 
+/* Styles the footer container, including its top border, spacing, and layout. */
 .footer {
     border-top: 1px solid #252525;
     padding: 22px 3%;
@@ -403,36 +458,43 @@ button {
     align-items: center;
 }
 
+/* Places the clock icon and date/time text side by side. */
 .footer-time {
     display: flex;
     align-items: center;
     gap: 13px;
 }
 
+/* Controls the size of the clock symbol. */
 .clock-icon {
     font-size: 34px;
 }
 
+/* Styles the displayed time. */
 .footer-time h3 {
     font-size: 17px;
     margin-bottom: 3px;
 }
 
+/* Styles the date below the time. */
 .footer-time p {
     font-size: 13px;
     color: #999;
 }
 
+/* Arranges social/profile links in a row. */
 .social-links {
     display: flex;
     gap: 25px;
 }
 
+/* Styles individual social/profile links. */
 .social-links a {
     font-size: 13px;
     color: #aaa;
 }
 
+/* Brightens a social/profile link when hovered. */
 .social-links a:hover {
     color: white;
 }
@@ -444,18 +506,22 @@ button {
 
 @media (max-width: 900px) {
 
+/* Arranges the navigation links in a row and removes the list bullets. */
     .nav-links {
         gap: 18px;
     }
 
+/* Lays out the skills and featured-project sections in columns. */
     .dashboard {
         grid-template-columns: 1fr;
     }
 
+/* Creates the main introduction area and divides it into two columns on larger screens. */
     .hero {
         grid-template-columns: 1fr;
     }
 
+/* Reserves and centres the visual/image area beside the hero text. */
     .hero-visual {
         height: 100px;
     }
@@ -464,6 +530,7 @@ button {
 
 @media (max-width: 600px) {
 
+/* Styles the top navigation bar and lays its contents out in one horizontal row. */
     .navbar {
         height: auto;
         padding: 20px;
@@ -471,55 +538,67 @@ button {
         gap: 20px;
     }
 
+/* Arranges the navigation links in a row and removes the list bullets. */
     .nav-links {
         width: 100%;
         flex-wrap: wrap;
         gap: 18px;
     }
 
+/* Styles the individual navigation links. */
     .nav-links a {
         padding-bottom: 5px;
     }
 
+/* Styles the button used to switch the website theme. */
     .theme-toggle {
         position: absolute;
         right: 20px;
         top: 17px;
     }
 
+/* Creates the main introduction area and divides it into two columns on larger screens. */
     .hero {
         padding: 45px 6%;
     }
 
+/* Styles the main heading in the hero section. */
     .hero h1 {
         font-size: 32px;
     }
 
+/* Styles the subtitle below the main hero heading. */
     .hero h2 {
         font-size: 19px;
     }
 
+/* Places the hero action buttons beside each other with spacing. */
     .hero-buttons {
         flex-wrap: wrap;
     }
 
+/* Styles the wide About callout banner on the home page. */
     .about-banner {
         margin: 0 5%;
         flex-wrap: wrap;
     }
 
+/* Styles the Learn More link like a button. */
     .learn-more {
         margin-left: 50px;
     }
 
+/* Arranges the small skill items in a three-column grid. */
     .skills-list {
         grid-template-columns: repeat(2, 1fr);
     }
 
+/* Arranges the home-page project cards in a two-column grid. */
     .project-list {
         grid-template-columns: 1fr;
     }
 
+/* Styles the footer container, including its top border, spacing, and layout. */
     .footer {
         flex-direction: column;
         align-items: flex-start;
@@ -533,17 +612,20 @@ button {
    ABOUT PAGE
 ================================ */
 
+/* Sets the maximum width, centring, and spacing of the About page content. */
 .about-page {
     max-width: 1100px;
     margin: 0 auto;
     padding: 75px 40px;
 }
 
+/* Controls the width and bottom spacing of the About page introduction. */
 .about-intro {
     max-width: 750px;
     margin-bottom: 65px;
 }
 
+/* Styles the small uppercase-style label above a page heading. */
 .section-label {
     color: #999;
     font-size: 12px;
@@ -551,12 +633,14 @@ button {
     margin-bottom: 18px;
 }
 
+/* Styles the main heading on the About page. */
 .about-intro h1 {
     font-size: 42px;
     letter-spacing: -1px;
     margin-bottom: 10px;
 }
 
+/* Styles the subtitle under the About page heading. */
 .about-intro h2 {
     font-size: 20px;
     color: #aaa;
@@ -564,6 +648,7 @@ button {
     margin-bottom: 25px;
 }
 
+/* Styles About introduction paragraphs, excluding the small section label. */
 .about-intro p:not(.section-label) {
     color: #aaa;
     font-size: 15px;
@@ -575,11 +660,13 @@ button {
 
 /* EDUCATION */
 
+/* Styles the Education section heading. */
 .education h2 {
     font-size: 24px;
     margin-bottom: 22px;
 }
 
+/* Creates the bordered card containing education information. */
 .education-card {
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid #303030;
@@ -589,11 +676,13 @@ button {
     transition: 0.2s ease;
 }
 
+/* Highlights and slightly lifts the education card on hover. */
 .education-card:hover {
     border-color: #666;
     transform: translateY(-3px);
 }
 
+/* Arranges the school/program details and date/tag in the card header. */
 .education-header {
     display: flex;
     justify-content: space-between;
@@ -601,16 +690,19 @@ button {
     margin-bottom: 18px;
 }
 
+/* Styles the school or institution name. */
 .education-header h3 {
     font-size: 19px;
     margin-bottom: 7px;
 }
 
+/* Styles the education date text. */
 .education-date {
     color: #999;
     font-size: 13px;
 }
 
+/* Styles the small status/type badge in the education card. */
 .education-tag {
     background: #252525;
     border: 1px solid #444;
@@ -620,6 +712,7 @@ button {
     color: #ccc;
 }
 
+/* Styles the paragraph directly inside the education card. */
 .education-card > p {
     color: #aaa;
     font-size: 14px;
@@ -631,14 +724,17 @@ button {
 
 @media (max-width: 600px) {
 
+/* Sets the maximum width, centring, and spacing of the About page content. */
     .about-page {
         padding: 45px 6%;
     }
 
+/* Styles the main heading on the About page. */
     .about-intro h1 {
         font-size: 34px;
     }
 
+/* Arranges the school/program details and date/tag in the card header. */
     .education-header {
         align-items: flex-start;
         gap: 15px;
@@ -650,6 +746,7 @@ button {
 
 /* SKILLS PAGE - COMPACT LAYOUT */
 
+/* Sets the width, centring, and spacing of the Skills page. */
 .skills-page {
     width: calc(100% - 60px);
     max-width: 1100px;
@@ -659,16 +756,19 @@ button {
 
 /* INTRO */
 
+/* Controls the width and spacing of the Skills page introduction. */
 .skills-intro {
     max-width: 600px;
     margin-bottom: 35px;
 }
 
+/* Styles the Skills page main heading. */
 .skills-intro h1 {
     font-size: 42px;
     margin-bottom: 10px;
 }
 
+/* Styles the final paragraph in the Skills introduction. */
 .skills-intro > p:last-child {
     font-size: 14px;
     line-height: 1.7;
@@ -677,6 +777,7 @@ button {
 
 /* GRID */
 
+/* Arranges skill categories in a two-column grid. */
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -686,6 +787,7 @@ button {
 
 /* CATEGORY CARDS */
 
+/* Creates the card for one skill category. */
 .skill-category {
     padding: 22px 24px;
     border: 1px solid #333;
@@ -694,21 +796,25 @@ button {
     transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
+/* Slightly lifts a skill category card and highlights its border on hover. */
 .skill-category:hover {
     transform: translateY(-3px);
     border-color: #777;
 }
 
+/* Styles the small number/label in a skill category. */
 .skill-number {
     font-size: 11px;
     margin-bottom: 14px;
 }
 
+/* Styles the title of each skill category. */
 .skill-category h2 {
     font-size: 19px;
     margin-bottom: 9px;
 }
 
+/* Styles the description inside a skill category. */
 .skill-description {
     font-size: 13px;
     line-height: 1.6;
@@ -717,12 +823,14 @@ button {
 
 /* SKILL BADGES */
 
+/* Arranges skill badges and lets them wrap onto another line. */
 .skill-items {
     display: flex;
     flex-wrap: wrap;
     gap: 7px;
 }
 
+/* Styles an individual skill badge/card. */
 .skill {
     padding: 9px 12px;
     font-size: 12px;
@@ -731,6 +839,7 @@ button {
 
 /* FOOTER NOTE */
 
+/* Styles the note at the bottom of the Skills page. */
 .skills-note {
     margin-top: 35px;
     font-size: 12px;
@@ -740,15 +849,18 @@ button {
 
 @media (max-width: 700px) {
 
+/* Sets the width, centring, and spacing of the Skills page. */
     .skills-page {
         width: calc(100% - 36px);
         padding-top: 40px;
     }
 
+/* Styles the Skills page main heading. */
     .skills-intro h1 {
         font-size: 34px;
     }
 
+/* Arranges skill categories in a two-column grid. */
     .skills-grid {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -759,6 +871,7 @@ button {
 
 /* PROJECTS PAGE */
 
+/* Sets the width, centring, and spacing of the Projects page. */
 .projects-page {
     width: calc(100% - 60px);
     max-width: 1100px;
@@ -766,16 +879,19 @@ button {
     padding: 55px 0 60px;
 }
 
+/* Controls the width and spacing of the Projects page introduction. */
 .projects-intro {
     max-width: 600px;
     margin-bottom: 30px;
 }
 
+/* Styles the Projects page main heading. */
 .projects-intro h1 {
     font-size: 42px;
     margin-bottom: 10px;
 }
 
+/* Styles the final paragraph in the Projects introduction. */
 .projects-intro > p:last-child {
     color: #999;
     font-size: 14px;
@@ -784,6 +900,7 @@ button {
 
 /* SEARCH AND FILTERS */
 
+/* Arranges the project search box and filter buttons. */
 .project-controls {
     display: flex;
     justify-content: space-between;
@@ -793,6 +910,7 @@ button {
     flex-wrap: wrap;
 }
 
+/* Styles the project search input field. */
 #project-search {
     width: 260px;
     padding: 11px 15px;
@@ -803,16 +921,19 @@ button {
     outline: none;
 }
 
+/* Highlights the search field when the user clicks or tabs into it. */
 #project-search:focus {
     border-color: #888;
 }
 
+/* Arranges the project filter buttons and allows them to wrap. */
 .project-filters {
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
 }
 
+/* Styles each project category filter button. */
 .filter-button {
     padding: 10px 15px;
     background: #151515;
@@ -824,6 +945,7 @@ button {
 }
 
 .filter-button:hover,
+/* Styles the filter button.active element(s). */
 .filter-button.active {
     background: white;
     color: black;
@@ -832,12 +954,14 @@ button {
 
 /* PROJECT GRID */
 
+/* Arranges the portfolio project cards in a two-column grid. */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
 }
 
+/* Creates the outer card for an individual portfolio project. */
 .portfolio-project {
     overflow: hidden;
     border: 1px solid #333;
@@ -846,6 +970,7 @@ button {
     transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
+/* Lifts a project card slightly and highlights its border on hover. */
 .portfolio-project:hover {
     transform: translateY(-4px);
     border-color: #777;
@@ -853,6 +978,7 @@ button {
 
 /* PROJECT IMAGES */
 
+/* Sets the size and clipping area for a project thumbnail. */
 .project-placeholder-image {
     height: 300px;
     overflow: hidden;
@@ -860,6 +986,7 @@ button {
     border-bottom: 1px solid #333;
 }
 
+/* Makes a project image fill its thumbnail without stretching it. */
 .project-placeholder-image img {
     width: 100%;
     height: 100%;
@@ -868,16 +995,19 @@ button {
     transition: transform 0.3s ease;
 }
 
+/* Zooms the project image slightly when its card is hovered. */
 .portfolio-project:hover .project-placeholder-image img {
     transform: scale(1.05);
 }
 
 /* PROJECT INFORMATION */
 
+/* Adds spacing around the title and details inside a project card. */
 .project-card-content {
     padding: 20px;
 }
 
+/* Styles the small project category label. */
 .project-type {
     color: #999;
     font-size: 10px;
@@ -885,11 +1015,13 @@ button {
     margin-bottom: 10px;
 }
 
+/* Styles the project title inside a card. */
 .project-card-content h2 {
     font-size: 19px;
     margin-bottom: 8px;
 }
 
+/* Styles the project description text. */
 .project-description {
     color: #999;
     font-size: 13px;
@@ -897,12 +1029,14 @@ button {
     margin-bottom: 15px;
 }
 
+/* Arranges technology badges in a row. */
 .project-technologies {
     display: flex;
     gap: 7px;
     margin-bottom: 18px;
 }
 
+/* Styles each technology badge. */
 .project-technologies span {
     padding: 7px 10px;
     border-radius: 20px;
@@ -911,6 +1045,7 @@ button {
     font-size: 11px;
 }
 
+/* Arranges project links/labels and separates them from the description with a border. */
 .project-links {
     display: flex;
     gap: 15px;
@@ -919,11 +1054,13 @@ button {
     border-top: 1px solid #333;
 }
 
+/* Styles the small text labels in the project links area. */
 .project-links span {
     color: #888;
     font-size: 11px;
 }
 
+/* Styles the message shown when the search/filter finds no projects; JavaScript controls when it appears. */
 .no-projects {
     display: none;
     color: #999;
@@ -936,27 +1073,33 @@ button {
 
 @media (max-width: 700px) {
 
+/* Sets the width, centring, and spacing of the Projects page. */
     .projects-page {
         width: calc(100% - 36px);
         padding-top: 40px;
     }
 
+/* Styles the Projects page main heading. */
     .projects-intro h1 {
         font-size: 34px;
     }
 
+/* Arranges the portfolio project cards in a two-column grid. */
     .project-grid {
         grid-template-columns: 1fr;
     }
 
+/* Styles the project search input field. */
     #project-search {
         width: 100%;
     }
 
 }
 
+/* Sets the styling for the /* selector. */
 /* {{{{{{{{{{GAME PAGE}}}}}}}}}} */
 
+/* Sets the width, centring, and spacing of the Game page. */
 .game-page {
     width: calc(100% - 60px);
     max-width: 1000px;
@@ -964,16 +1107,19 @@ button {
     padding: 55px 0 70px;
 }
 
+/* Controls the width and spacing of the Game page introduction. */
 .game-intro {
     max-width: 600px;
     margin-bottom: 35px;
 }
 
+/* Styles the Game page main heading. */
 .game-intro h1 {
     font-size: 50px;
     margin-bottom:10px;
 }
 
+/* Styles the final paragraph in the Game page introduction. */
 .game-intro > p:last-child {
     color: #999;
     font-size: 14px;
@@ -982,6 +1128,7 @@ button {
 
 /* GAME CONTAINER */
 
+/* Creates the bordered container around the reaction-time game. */
 .reaction-game {
     border: 1px solid #333;
     border-radius: 12px;
@@ -989,12 +1136,14 @@ button {
     background: rgba(255, 255, 255, 0.02);
 }
 
+/* Arranges the game statistics in a row. */
 .game-stats {
     display: flex;
     gap: 40px;
     margin-bottom: 22px;
 }
 
+/* Styles the small labels above each game statistic. */
 .stat p {
     color: #999;
     font-size: 10px;
@@ -1002,12 +1151,14 @@ button {
     margin-bottom: 8px;
 }
 
+/* Styles the value displayed for a game statistic. */
 .stat h2 {
     font-size: 22px;
 }
 
 /* GAME BOX */
 
+/* Creates and centres the main interactive area of the reaction game. */
 .game-box {
     min-height: 260px;
     border: 1px solid #333;
@@ -1023,20 +1174,24 @@ button {
     cursor: default;
 }
 
+/* Styles the main instruction/status heading inside the game area. */
 .game-box h2 {
     font-size: 23px;
     margin-bottom: 10px;
 }
 
+/* Styles the supporting text inside the game area. */
 .game-box p {
     color: #aaa;
     font-size: 13px;
 }
 
+/* Changes the game area to its waiting-state colour. */
 .game-box.waiting {
     background: #a83232;
 }
 
+/* Changes the game area to its ready/go colour and makes it clickable. */
 .game-box.go {
     background: #25834a;
     cursor: pointer;
@@ -1044,6 +1199,7 @@ button {
 
 /* GAME BUTTON */
 
+/* Styles the button used to start or interact with the game. */
 .game-button {
     margin-top: 20px;
     padding: 12px 25px;
@@ -1055,10 +1211,12 @@ button {
     cursor: pointer;
 }
 
+/* Changes the button appearance when hovered. */
 .game-button:hover {
     opacity: 0.8;
 }
 
+/* Styles the small instructions below the reaction game. */
 .game-rules {
     color: #888;
     font-size: 12px;
@@ -1069,19 +1227,23 @@ button {
 
 @media (max-width: 700px) {
 
+/* Sets the width, centring, and spacing of the Game page. */
     .game-page {
         width: calc(100% - 36px);
         padding-top: 40px;
     }
 
+/* Styles the Game page main heading. */
     .game-intro h1 {
         font-size: 34px;
     }
 
+/* Creates the bordered container around the reaction-time game. */
     .reaction-game {
         padding: 16px;
     }
 
+/* Creates and centres the main interactive area of the reaction game. */
     .game-box {
         min-height: 220px;
     }
@@ -1093,6 +1255,7 @@ button {
    SNAKE GAME
 ================================ */
 
+/* Creates the main container/card for the Snake game. */
 .snake-game {
     max-width: 600px;
     margin: 0 auto;
@@ -1104,12 +1267,14 @@ button {
 
 /* SCORE */
 
+/* Places the Snake game score information at opposite ends. */
 .snake-stats {
     display: flex;
     justify-content: space-between;
     margin-bottom: 20px;
 }
 
+/* Styles the labels above the Snake game score values. */
 .snake-stat p {
     color: #999;
     font-size: 11px;
@@ -1117,12 +1282,14 @@ button {
     margin-bottom: 6px;
 }
 
+/* Styles the Snake game score values. */
 .snake-stat h2 {
     font-size: 25px;
 }
 
 /* GAME STATUS */
 
+/* Styles the message that tells the player the Snake game's current status. */
 #snake-status {
     color: #aaa;
     font-size: 13px;
@@ -1132,6 +1299,7 @@ button {
 
 /* GAME BOARD */
 
+/* Sets the size, border, and clipping area around the Snake game board. */
 .snake-board-wrap {
     width: 100%;
     max-width: 400px;
@@ -1141,6 +1309,7 @@ button {
     overflow: hidden;
 }
 
+/* Displays the actual Snake game drawing area and keeps its pixel-art look. */
 #game-canvas {
     display: block;
     width: 100%;
@@ -1151,6 +1320,7 @@ button {
 
 /* BUTTONS */
 
+/* Centres the Snake game buttons and adds spacing above them. */
 .snake-buttons {
     display: flex;
     justify-content: center;
@@ -1159,6 +1329,7 @@ button {
 }
 
 .snake-buttons .game-button,
+/* Styles the snake buttons .restart button element(s). */
 .snake-buttons .restart-button {
     margin: 0;
 }
@@ -1166,6 +1337,7 @@ button {
 
 /* INSTRUCTIONS */
 
+/* Arranges the Snake game instructions below the board. */
 .snake-instructions {
     display: flex;
     justify-content: center;
@@ -1176,11 +1348,13 @@ button {
     margin-top: 25px;
 }
 
+/* Styles the Snake game instruction text. */
 .snake-instructions p {
     color: #999;
     font-size: 12px;
 }
 
+/* Makes important key names or words in the instructions stand out. */
 .snake-instructions strong {
     color: white;
 }
@@ -1189,14 +1363,17 @@ button {
 
 @media (max-width: 600px) {
 
+/* Creates the main container/card for the Snake game. */
     .snake-game {
         padding: 15px;
     }
 
+/* Styles the direction controls element(s). */
     .direction-controls {
         display: flex;
     }
 
+/* Arranges the Snake game instructions below the board. */
     .snake-instructions {
         flex-direction: column;
         gap: 10px;
@@ -1208,31 +1385,37 @@ button {
    CONTACT PAGE
 ================================ */
 
+/* Sets the width, centring, and spacing of the Contact page. */
 .contact-page {
     max-width: 1100px;
     margin: 0 auto;
     padding: 55px 30px 80px;
 }
 
+/* Controls the width and spacing of the Contact page introduction. */
 .contact-intro {
     max-width: 650px;
     margin-bottom: 55px;
 }
 
+/* Styles the main Contact page heading. */
 .contact-intro h1 {
     font-size: 48px;
     margin: 15px 0;
 }
 
+/* Highlights the selected part of the Contact heading in green. */
 .contact-intro h1 span {
     color: #baffb2;
 }
 
+/* Styles the final paragraph in the Contact introduction. */
 .contact-intro > p:last-child {
     color: #999;
     line-height: 1.7;
 }
 
+/* Creates the two-column layout for contact details and the form. */
 .contact-layout {
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
@@ -1240,12 +1423,14 @@ button {
 }
 
 .contact-info h2,
+/* Styles the contact form container h2 element(s). */
 .contact-form-container h2 {
     font-size: 23px;
     margin-bottom: 15px;
 }
 
 .contact-info > p,
+/* Styles the form description element(s). */
 .form-description {
     color: #999;
     font-size: 14px;
@@ -1253,10 +1438,12 @@ button {
     margin-bottom: 30px;
 }
 
+/* Adds spacing between individual contact details. */
 .contact-detail {
     margin-bottom: 25px;
 }
 
+/* Styles the small label above a contact detail. */
 .contact-detail span {
     display: block;
     color: #888;
@@ -1266,18 +1453,21 @@ button {
 }
 
 .contact-detail p,
+/* Styles the contact detail a element(s). */
 .contact-detail a {
     color: #eee;
     font-size: 14px;
     text-decoration: none;
 }
 
+/* Highlights a contact link when hovered. */
 .contact-detail a:hover {
     color: #baffb2;
 }
 
 /* FORM */
 
+/* Creates the bordered panel around the contact form. */
 .contact-form-container {
     background: rgba(255, 255, 255, 0.02);
     border: 1px solid #333;
@@ -1285,10 +1475,12 @@ button {
     padding: 30px;
 }
 
+/* Adds spacing between form fields. */
 .form-group {
     margin-bottom: 22px;
 }
 
+/* Places and styles the label above each form field. */
 .form-group label {
     display: block;
     margin-bottom: 9px;
@@ -1297,6 +1489,7 @@ button {
 }
 
 .form-group input,
+/* Allows the message box to be resized vertically, not horizontally. */
 .form-group textarea {
     width: 100%;
     padding: 13px;
@@ -1311,14 +1504,17 @@ button {
 }
 
 .form-group input:focus,
+/* Controls the focused appearance of .form-group textarea when the user selects it. */
 .form-group textarea:focus {
     border-color: #baffb2;
 }
 
+/* Allows the message box to be resized vertically, not horizontally. */
 .form-group textarea {
     resize: vertical;
 }
 
+/* Styles the validation error text shown below a form field. */
 .error-message {
     display: block;
     color: #ff7777;
@@ -1327,10 +1523,12 @@ button {
     min-height: 15px;
 }
 
+/* Highlights a form field that failed validation. */
 .form-group .input-error {
     border-color: #ff7777;
 }
 
+/* Styles the contact form submit button. */
 .contact-submit {
     padding: 13px 22px;
     background: #baffb2;
@@ -1342,11 +1540,13 @@ button {
     transition: 0.2s;
 }
 
+/* Changes and slightly lifts the submit button on hover. */
 .contact-submit:hover {
     background: #a2e99a;
     transform: translateY(-2px);
 }
 
+/* Styles the success message shown after a valid form submission. */
 .form-success {
     color: #baffb2;
     font-size: 13px;
@@ -1358,15 +1558,18 @@ button {
 
 @media (max-width: 750px) {
 
+/* Creates the two-column layout for contact details and the form. */
     .contact-layout {
         grid-template-columns: 1fr;
         gap: 40px;
     }
 
+/* Styles the main Contact page heading. */
     .contact-intro h1 {
         font-size: 36px;
     }
 
+/* Creates the bordered panel around the contact form. */
     .contact-form-container {
         padding: 20px;
     }
@@ -1375,16 +1578,19 @@ button {
 
 /* PROFESSIONAL EXPERIENCE */
 
+/* Adds space above and below the Professional Experience section. */
 .experience {
     margin-top: 85px;
     margin-bottom: 85px;
 }
 
+/* Styles the Professional Experience section heading. */
 .experience h2 {
     font-size: 26px;
     margin: 15px 0 25px;
 }
 
+/* Creates the bordered card containing one experience entry. */
 .experience-card {
     width: 100%;
     box-sizing: border-box;
@@ -1396,6 +1602,7 @@ button {
 
 /* EXPERIENCE CARD CONTENT */
 
+/* Arranges the workplace/role details and date or tag in the experience card header. */
 .experience-header {
     display: flex;
     justify-content: space-between;
@@ -1404,16 +1611,19 @@ button {
     margin-bottom: 20px;
 }
 
+/* Styles the workplace or organization name. */
 .experience-header h3 {
     font-size: 20px;
     margin-bottom: 6px;
 }
 
+/* Styles the role/job title below the organization name. */
 .experience-role {
     color: #aaa;
     font-size: 13px;
 }
 
+/* Styles the small badge showing the experience type or status. */
 .experience-tag {
     padding: 7px 12px;
     background: rgba(186, 255, 178, 0.1);
@@ -1422,6 +1632,7 @@ button {
     font-size: 11px;
 }
 
+/* Styles the description directly inside the experience card. */
 .experience-card > p {
     color: #aaa;
     font-size: 14px;
@@ -1429,6 +1640,7 @@ button {
 }
 
 @media (max-width: 600px) {
+/* Creates the bordered card containing one experience entry. */
     .experience-card {
         padding: 18px;
     }
@@ -1436,6 +1648,7 @@ button {
 
 /* FOOTER */
 
+/* Styles the footer container, including its top border, spacing, and layout. */
 .footer {
     width: 100%;
     padding: 35px 8%;
@@ -1444,6 +1657,7 @@ button {
     margin-top: 60px;
 }
 
+/* Arranges the footer's name/copyright, navigation, and social links. */
 .footer-content {
     max-width: 1200px;
     margin: 0 auto;
@@ -1454,23 +1668,27 @@ button {
     gap: 25px;
 }
 
+/* Styles your name in the footer. */
 .footer-info h3 {
     font-size: 18px;
     margin-bottom: 8px;
 }
 
+/* Styles the copyright line in the footer. */
 .footer-info p {
     font-size: 13px;
     color: var(--text-secondary);
 }
 
 .footer-nav,
+/* Styles the footer socials element(s). */
 .footer-socials {
     display: flex;
     flex-wrap: wrap;
     gap: 18px;
 }
 
+/* Sets the normal appearance of all links inside the footer. */
 .footer a {
     color: var(--text-color);
     text-decoration: none;
@@ -1478,6 +1696,7 @@ button {
     transition: color 0.3s ease;
 }
 
+/* Changes the footer link colour when hovered. */
 .footer a:hover {
     color: var(--accent-color);
 }
@@ -1486,10 +1705,12 @@ button {
 
 @media (max-width: 600px) {
 
+/* Styles the footer container, including its top border, spacing, and layout. */
     .footer {
         padding: 30px 20px;
     }
 
+/* Arranges the footer's name/copyright, navigation, and social links. */
     .footer-content {
         flex-direction: column;
         align-items: center;
@@ -1497,9 +1718,9 @@ button {
     }
 
     .footer-nav,
+/* Styles the footer socials element(s). */
     .footer-socials {
         justify-content: center;
     }
 
 }
-
