@@ -1,6 +1,6 @@
 
 /* ================================
-   1. GENERAL SETTINGS
+   Background and General Styles
 ================================ */
 
 /* Applies to every element: removes browser-default spacing and makes width/height calculations easier. */
@@ -359,7 +359,7 @@ button {
 
 /* Creates the image/thumbnail area at the top of a featured project card. */
 .project-image {
-    height: 105px;
+    height: 200px;
     display: flex;
     align-items: center;
     justify-content: center;
