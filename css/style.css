@@ -178,13 +178,6 @@ button {
 }
 
 
-/* Reserves and centres the visual/image area beside the hero text. */
-.hero-visual {
-    height: 350px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 
 /* Makes the placeholder fill the available visual area. */
 .visual-placeholder {
