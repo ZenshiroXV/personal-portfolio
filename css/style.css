@@ -155,7 +155,7 @@ button {
 
 /* Styles the main, filled hero button. */
 .button-primary {
-    background: white;
+    background: rgb(230, 10, 10);
     color: black;
 }
 
