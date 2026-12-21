@@ -114,16 +114,7 @@ button {
     z-index: 1;
 }
 
-/* Styles the small welcome label above the main heading. */
-.welcome-badge {
-    display: inline-block;
-    background: #1d1d1d;
-    border: 1px solid #303030;
-    border-radius: 30px;
-    padding: 10px 18px;
-    font-size: 13px;
-    margin-bottom: 20px;
-}
+
 
 /* Styles the main heading in the hero section. */
 .hero h1 {
@@ -186,8 +177,6 @@ button {
     transform: translateY(-2px);
 }
 
-
-/* Empty space reserved for the cat image */
 
 /* Reserves and centres the visual/image area beside the hero text. */
 .hero-visual {
